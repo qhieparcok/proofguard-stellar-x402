@@ -1,0 +1,28 @@
+{
+  "name": "proofguard-stellar-x402",
+  "version": "0.1.0",
+  "description": "ProofGuard verification layer for x402 AI-agent payments on Stellar testnet",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "tsx --test tests/proofguard.test.ts",
+    "server": "tsx src/server.ts",
+    "agent": "tsx src/client.ts",
+    "demo": "tsx scripts/demo-testnet.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@stellar/stellar-sdk": "^17.5.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  }
+}
